@@ -1,0 +1,6 @@
+{
+  "name": "Odia Bus Driver Music Player",
+  "description": "An aesthetic Odia bus journey music player featuring YouTube playlist playback, custom bus illustration with interactive horn, and a serene evening road atmosphere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
